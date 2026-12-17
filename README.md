@@ -9,6 +9,10 @@
 
 **Vtol-EDF-Project** is a compact, coaxial **Electric Ducted Fan (EDF) Vertical Take-Off and Landing (VTOL)** drone concept. Inspired by thrust-vectoring ducted-fan platforms (such as the *Sprite* or *X-Fury* / *F-35* lift-fan architectures), the goal was to achieve stable hovering and agile attitude control using a single central propulsion unit combined with active aerodynamic control vanes.
 
+  <p align="center">
+  <img src=vtol1.png />
+</p>
+
 ---
 
 ## 🛠️ CAD Architecture & Design Highlights
